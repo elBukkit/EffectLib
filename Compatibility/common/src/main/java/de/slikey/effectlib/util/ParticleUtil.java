@@ -35,7 +35,7 @@ public enum ParticleUtil {
 	TOWN_AURA("town_aura", "mycelium", "townaura"),
 	ENCHANTMENT_TABLE("enchantment_table", "enchant", "enchantmenttable"),
 	REDSTONE("redstone", "dust", "reddust"),
-	SNOWBALL("snowball", "item_snowball", "snowballpoof"),
+	SNOWBALL("snowball", "item_snowball", "snowballpoof", "snowflake"),
 	SLIME("slime", "item_slime"),
 	MOB_APPEARANCE("mob_appearance", "elder_guardian", "mobappearance"),
 	SNOW_SHOVEL("snow_shovel", "snowshovel"),
