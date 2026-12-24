@@ -1,5 +1,7 @@
 # CHANGELOG
 
+# 11.2
+
 # 11.1
 
  - Add snowball alias for snowflake particle in 26.4

@@ -42,7 +42,7 @@ Then, add the EffectLib dependency:
         <dependency>
             <groupId>com.elmakers.mine.bukkit</groupId>
             <artifactId>EffectLib</artifactId>
-            <version>11.1</version>
+            <version>11.2-SNAPSHOT</version>
             <scope>compile</scope>
         </dependency>
 
